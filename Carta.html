@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es.PE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta</title>
+    <link rel="stylesheet" href="styleCarta.css">
+</head>
+<body>
+
+    <nav class="navegacion">
+            <div class="logocontainer">
+                <a href="index.html">
+                <img src="imagen2.jpg" alt="Banner de restaurante" class="logoimagen">
+                </a>
+            </div>
+
+            <ul class="menuprincipal">
+                <li class="tienedesplegable">
+                    <details class="contenedordesplegable" name="menurestaurante">
+                    <summary class="botonpadre">CARTA 🠗</summary>
+                    <ul class="submenu">
+                        <li><a href="Carta.html" class="activo">CARTA</a></li>
+                        <li><a href="PollosALABrasa.html">POLLOS A LA BRASA</a></li>
+                        <li><a href="Almuerzos.html">ALMUERZOS</a></li>
+                    </ul>
+                    </details> 
+                </li>
+            <ul class="menuprincipal">
+                <li class="tienedesplegable">
+                    <details class="contenedordesplegable" name="menurestaurante">
+                    <summary class="botonpadre">BAR 🠗</summary>
+                    <ul class="submenu">
+                        <li><a href="CartaBar.html">CARTA BAR</a></li>
+                    </ul>
+                    </details> 
+                </li>
+            <ul class="menuprincipal">
+                <li class="tienedesplegable">
+                    <details class="contenedordesplegable" name="menurestaurante">
+                    <summary class="botonpadre">DELIVERY 🠗</summary>
+                    <ul class="submenu">
+                        <li><a href="Delivery.html">DELIVERY</a></li>
+                    </ul>
+                    </details> 
+                </li>
+
+                <li class="tienedesplegable">
+                    <a href="Reservas.html" class="botonpadre linkdirecto">RESERVAS</a>
+                </li>
+                
+                </ul>
+        </nav>
+
+        <script>
+            // Escuchamos los clics en toda la pantalla
+            document.addEventListener('click', function (evento) {
+                // Buscamos todos los menús desplegables que tengan el atributo name
+                const menus = document.querySelectorAll('details[name="menurestaurante"]');
+            
+                menus.forEach(menu => {
+                    // Si el clic NO fue dentro del menú que está abierto, lo cerramos
+                    if (!menu.contains(evento.target)) {
+                        menu.removeAttribute('open');
+                    }
+                });
+            });
+        </script>
+
+        <div class="banerdecentro">
+        <img src="imagen1.jpg" alt="Fondo Restaurante" class="fondoimagen">
+        </div>
+
+        <section class="seccionhorarios">
+    <div class="contenedorcolumnas">
+        
+        <div class="columnahorario">
+            <h2>Horario de ingreso</h2>
+            <ul class="listachecks">
+                <li>Domingo a jueves de 12:00 p.m. a 11:00 p.m.</li>
+                <li>Viernes y sábado de 12:00 p.m. a 11:30 p.m.</li>
+            </ul>
+        </div>
+
+        <div class="columnahorario">
+            <h2>Cierre de Cocina</h2>
+            <p class="bajadatexto">Puedes hacer tu pedido hasta:</p>
+            <ul class="listachecks">
+                <li>Domingo a jueves 11:30 p.m.</li>
+                <li>Viernes y sábado 12:00 a.m.</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="contenedorcarta">
+        <img src="Imagen3.jpg" alt="" class="bloqueimagensuperior">
+        <img src="Imagen4.jpg" alt="" class="bloqueimagencarta">
+    </div>
+
+
+    <div class="cartacontenedor">
+        <div class="cabezeratitulos">
+            <h1 class="tituloprincipal">Tu eliges el almuerzo<br>nosotros ponemos la bebida</h1>
+        </div>
+    
+        <ul class="condicioneslista">
+            <li>De lunes a viernes de 12:00 pm a 5 pm (No feriados)</li>
+            <li>Aplica para salón, llevar y delivery.</li>
+        </ul>
+
+        <p class="subtitulopide">Pide una de estas opciones :</p>
+
+        <ul class="listaplatos">
+            <li class="destacado">1/4 de pollo a la brasa <span class="iconocomida">🐔</span></li>
+            <li>Anticuchos</li>
+            <li>Brochetas de pollo a la parrilla</li>
+            <li>Pollo saltado</li>
+            <li>Mollejitas</li>
+            <li>Arroz chaufa de pollo</li>
+            <li>Arroz chaufa de pollo</li>
+            <li>Arroz chaufa de lomo fino</li>
+            <li>Arroz chaufa parrillero</li>
+        </ul>
+        <br>
+        <p class="subtitulopide">Y te invitamos cualquiera de estas bebidas personales :</p>
+        
+        <ul class="listabebidas">
+            <li>Chicha morada</li>
+            <li>Limonada</li>
+            <li>Maracuyá</li>
+            <li>Jugo de piña</li>
+        </ul>
+
+    </div>
+
+    <main class="contenedorprincipal">
+    <div class="gridrestaurante">
+    <div class="cardplato">
+        <div class="contenedorimagen">
+            <img src="mollejitas.jpg" alt="Mollejitas">
+            <span class="etiquetapromo">BEBIDA<br>PERSONAL<br>GRATIS*</span>
+            <h3 class="tituloplatofoto">MOLLEJITAS</h3>
+        </div>
+        <div class="infoplato">
+            <p class="precio">S/ 31.00</p>
+            <p class="descripcion">300 gr de mollejitas de pollo, papas sancochadas y choclo.</p>
+        </div>
+    </div>
+
+    <div class="cardplato">
+        <div class="contenedorimagen">
+            <img src="brochetas.jpg" alt="Brochetas de Pollo">
+            <span class="etiquetapromo">BEBIDA<br>PERSONAL<br>GRATIS*</span>
+            <h3 class="tituloplatofoto">BROCHETAS DE POLLO</h3>
+        </div>
+        <div class="infoplato">
+            <p class="precio">S/ 35.00</p>
+            <p class="descripcion">2 palitos, papas sancochadas y choclo.</p>
+        </div>
+    </div>
+
+    <div class="cardplato">
+        <div class="contenedorimagen">
+            <img src="anticuchos.jpg" alt="Brochetas de Pollo">
+            <span class="etiquetapromo">BEBIDA<br>PERSONAL<br>GRATIS*</span>
+            <h3 class="tituloplatofoto">ANTICUCHOS</h3>
+        </div>
+        <div class="infoplato">
+            <p class="precio">S/ 34.00</p>
+            <p class="descripcion">2 palitos, papas sancochadas y choclo</p>
+        </div>
+    </div>
+
+    <div class="cardplato">
+        <div class="contenedorimagen">
+            <img src="pollo.jpg" alt="Brochetas de Pollo">
+            <span class="etiquetapromo">BEBIDA<br>PERSONAL<br>GRATIS*</span>
+            <h3 class="tituloplatofoto">1/4 POLLO A LA BRASA</h3>
+        </div>
+        <div class="infoplato">
+            <p class="precio">S/ 27.00</p>
+            <p class="descripcion">1/4 de pollo a la brasa con papas amarillas fritas y ensalada</p>
+        </div>
+    </div>
+
+    <div class="cardplato">
+        <div class="contenedorimagen">
+            <img src="papas.jpg" alt="Brochetas de Pollo">
+            <span class="etiquetapromo">BEBIDA<br>PERSONAL<br>GRATIS*</span>
+            <h3 class="tituloplatofoto">POLLO SALTADO</h3>
+        </div>
+        <div class="infoplato">
+            <p class="precio">S/ 34.00</p>
+            <p class="descripcion">200 gr de pollo, arroz y papas amarillas fritas</p>
+        </div>
+    </div>
+
+    <div class="cardplato">
+        <div class="contenedorimagen">
+            <img src="lomo.jpg" alt="Brochetas de Pollo">
+            <span class="etiquetapromo">BEBIDA<br>PERSONAL<br>GRATIS*</span>
+            <h3 class="tituloplatofoto">LOMO SALTADO</h3>
+        </div>
+        <div class="infoplato">
+            <p class="precio">S/ 42.00</p>
+            <p class="descripcion">200 gr de lomo fino, arroz y papas amarillas fritas</p>
+        </div>
+    </div>
+</div>
+</main>
+    <footer class="piepagina">
+
+    <div class="bloquecolumnastextos">
+
+        <div class="columnaizquierda">
+            <h3 class="tituloseccion">ATENCIÓN EN LOCAL:</h3>
+            <p class="textomenu">Domingo a jueves: Ingreso de 12:00 p.m. a 11:00 p.m.</p>
+            <p class="textomenu">Viernes y sábado: Ingreso de 12:00 p.m. a 11:30 p.m.</p>
+            
+            <h3 class="tituloseccion mt2">PARA LLEVAR:</h3>
+            <p class="textomenu">Domingo a jueves de 12:00 p.m. a 11:30 p.m.</p>
+            <p class="textomenu">Viernes y sábado de 12:00 p.m. a 12:00 a.m.</p>
+            
+            <div class="textobuenastardes">
+                <p>Hola, buenas tardes a todos.</p>
+                <p>Es un gusto saludarles. Esperamos que disfruten de su visita.</p>
+            </div>
+        </div>
+        </div>
+
+        <div class="columnaderecha">
+            <div class="enlaceslegales">
+                <a href="#">Libro de reclamaciones</a>
+                <a href="#">Política de privacidad</a>
+            </div>
+            
+            <h2 class="titulodireccion">Dirección</h2>
+            <p class="textodireccion">Av. Universitaria Norte 10481 – Urb. San Felipe – Comas</p>
+            <p class="textodireccion">Av. Micaela Bastidas Mz E2 Lt5 Urb. El Alamo – Comas</p>
+            
+            <p class="copyright">©2026 Gio's Restaurante. Todos los Derechos Reservados.</p>
+
+            <div class="textobuenasnoches">
+                <p>Hola, buenas noches. Esperamos que pasen una velada maravillosa y vuelvan pronto.</p>
+            </div>
+        </div>
+    </div>
+</div>
+    </footer>
+
+    <!--boton flotante de wasap-->
+    <!--Reemplaza +51 955 035 726-->
+    <a href="https://api.whatsapp.com/send/?phone=51955035726&text=Hola,+me+gustaria+reservar+un+pedido" class="botonwasap" target="_blank">
+        <img src="https://static.vecteezy.com/system/resources/previews/016/716/480/non_2x/whatsapp-icon-free-png.png" alt="WhatsApp">
+        <span class="tooltipwasap">¿Enviar mi pedido por WhatsApp?</span>
+    </a>
+
+    <script>
+        if (performance.navigation.type === performance.navigation.TYPE_RELOAD) {
+            window.location.href = "index.html";
+        }
+    </script>
+</body>
+</html>

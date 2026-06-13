@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es.PE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery</title>
+    <link rel="stylesheet" href="styleDelivery.css">
+</head>
+<body>
+
+    <nav class="navegacion">
+            <div class="logocontainer">
+                <a href="index.html">
+                <img src="imagen2.jpg" alt="Banner de restaurante" class="logoimagen">
+                </a>
+            </div>
+
+            <ul class="menuprincipal">
+                <li class="tienedesplegable">
+                    <details class="contenedordesplegable" name="menurestaurante">
+                    <summary class="botonpadre">CARTA 🠗</summary>
+                    <ul class="submenu">
+                        <li><a href="Carta.html">CARTA</a></li>
+                        <li><a href="PollosALABrasa.html">POLLOS A LA BRASA</a></li>
+                        <li><a href="Almuerzos.html">ALMUERZOS</a></li>
+                    </ul>
+                    </details> 
+                </li>
+            <ul class="menuprincipal">
+                <li class="tienedesplegable">
+                    <details class="contenedordesplegable" name="menurestaurante">
+                    <summary class="botonpadre">BAR 🠗</summary>
+                    <ul class="submenu">
+                        <li><a href="CartaBar.html">CARTA BAR</a></li>
+                    </ul>
+                    </details> 
+                </li>
+            <ul class="menuprincipal">
+                <li class="tienedesplegable">
+                    <details class="contenedordesplegable" name="menurestaurante">
+                    <summary class="botonpadre">DELIVERY 🠗</summary>
+                    <ul class="submenu">
+                        <li><a href="Delivery.html">DELIVERY</a></li>
+                    </ul>
+                    </details> 
+                </li>
+
+                <li class="tienedesplegable">
+                    <a href="Reservas.html" class="botonpadre linkdirecto">RESERVAS</a>
+                </li>
+                
+                </ul>
+        </nav>
+
+        <script>
+            // Escuchamos los clics en toda la pantalla
+            document.addEventListener('click', function (evento) {
+                // Buscamos todos los menús desplegables que tengan el atributo name
+                const menus = document.querySelectorAll('details[name="menurestaurante"]');
+            
+                menus.forEach(menu => {
+                    // Si el clic NO fue dentro del menú que está abierto, lo cerramos
+                    if (!menu.contains(evento.target)) {
+                        menu.removeAttribute('open');
+                    }
+                });
+            });
+        </script>
+
+        <div class="banerdecentro">
+        <img src="imagen1.jpg" alt="Fondo Restaurante" class="fondoimagen">
+        </div>
+
+        <main class="gridcontainer">
+            <section class="card">
+                <h2>Canales de atención</h2>
+                <ul class="listacheck">
+                    <li>Llamando por WhatsApp al 902 392 304</li>
+                    <li>Llamando por WhatsApp al 902 392 307</li>
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2>Horario de delivery</h2>
+                <p class="subtitulo">Puedes hacer tu pedido en el siguiente horario: </p>
+                <ul class="listacheck">
+                    <li>Domingo a Jueves de 12:00 pm a 11:30 pm</li>
+                    <li>Viernes a Sábado de 12:00 pm a 12:00 am</li>
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2>Formas de pago</h2>
+                <p class="nota">Por seguridad recomendamos el pago por tarjeta. </p>
+                <div class="metodospago">
+                    <img src="visa.jpg" alt="" class="logotarjeta">
+                    <img src="mastercard.jpg" alt="" class="logotarjeta">
+                </div>
+                <p class="notaefectivo">También puedes pagar en efectivo. Te recordamos que :  no aceptamos billetes de $100 USD.</p>
+            </section>
+
+            <section class="card">
+                <h2>Precio</h2>
+                <p class="preciotexto">El servicio es de S/ 4.00</p>
+            </section>
+
+            <section class="card">
+                <h2>Zona de reparto</h2>
+                <p class="preciotexto">Puedes ver la zona de reparto en Google Maps <a href="https://maps.app.goo.gl/i9gU1f2wgAqi4mvx8">aquí</a></p>
+
+                <div class="mapaholder">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7807.481134826613!2d-77.0687431!3d-11.9231344!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105d1b13f1d1727%3A0xa23b903b109dc54!2sHotel%20Hacienda%20Lima%20Norte!5e0!3m2!1ses!2spe!4v1780451699973!5m2!1ses!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </section>
+        </main>
+
+        <div class="seccionterminos">
+    
+    <div class="itemtermino">
+        <span class="iconoadvertencia">!</span>
+        <p>Nuestras cremas de la casa son para consumir el día de la compra (mantener refrigerado entre 0°C y 4°C.</p>
+    </div>
+    
+    <div class="itemtermino">
+        <span class="iconoadvertencia">!</span>
+        <p>Nuestra chicha, maracuyá y limonada son para consumir EL DIA DE LA COMPRA (mantener regrigerado entre 0°C y 4°C.</p>
+    </div>
+
+    <div class="itemtermino">
+        <span class="iconoadvertencia">!</span>
+        <p>Es responsabilidad del cliente asegurase que al momento de la entrega del producto, este se encuentre conforme.</p>
+    </div>
+
+    <div class="itemtermino">
+        <span class="iconoadvertencia">!</span>
+        <p>En caso el cliente no se encuentre conforme con el servicio o quisiera interponer una queja, podrá comunicarlo a través del <span class="linkfalso">LIBRO DE RECLAMACIONES VIRTUAL</span></p>
+    </div>
+
+    </div>
+
+    <footer class="piepagina">
+
+    <div class="bloquecolumnastextos">
+
+        <div class="columnaizquierda">
+            <h3 class="tituloseccion">ATENCIÓN EN LOCAL:</h3>
+            <p class="textomenu">Domingo a jueves: Ingreso de 12:00 p.m. a 11:00 p.m.</p>
+            <p class="textomenu">Viernes y sábado: Ingreso de 12:00 p.m. a 11:30 p.m.</p>
+            
+            <h3 class="tituloseccion mt2">PARA LLEVAR:</h3>
+            <p class="textomenu">Domingo a jueves de 12:00 p.m. a 11:30 p.m.</p>
+            <p class="textomenu">Viernes y sábado de 12:00 p.m. a 12:00 a.m.</p>
+            
+            <div class="textobuenastardes">
+                <p>Hola, buenas tardes a todos.</p>
+                <p>Es un gusto saludarles. Esperamos que disfruten de su visita.</p>
+            </div>
+        </div>
+        </div>
+
+        <div class="columnaderecha">
+            <div class="enlaceslegales">
+                <a href="#">Libro de reclamaciones</a>
+                <a href="#">Política de privacidad</a>
+            </div>
+            
+            <h2 class="titulodireccion">Dirección</h2>
+            <p class="textodireccion">Av. Universitaria Norte 10481 – Urb. San Felipe – Comas</p>
+            <p class="textodireccion">Av. Micaela Bastidas Mz E2 Lt5 Urb. El Alamo – Comas</p>
+            
+            <p class="copyright">©2026 Gio's Restaurante. Todos los Derechos Reservados.</p>
+
+            <div class="textobuenasnoches">
+                <p>Hola, buenas noches. Esperamos que pasen una velada maravillosa y vuelvan pronto.</p>
+            </div>
+        </div>
+    </div>
+</div>
+    </footer>
+
+    <!--boton flotante de wasap-->
+    <!--Reemplaza +51 955 035 726-->
+    <a href="https://api.whatsapp.com/send/?phone=51955035726&text=Hola,+me+gustaria+reservar+un+pedido" class="botonwasap" target="_blank">
+        <img src="https://static.vecteezy.com/system/resources/previews/016/716/480/non_2x/whatsapp-icon-free-png.png" alt="WhatsApp">
+        <span class="tooltipwasap">¿Enviar mi pedido por WhatsApp?</span>
+    </a>
+
+    <script>
+        if (performance.navigation.type === performance.navigation.TYPE_RELOAD) {
+            window.location.href = "index.html";
+        }
+    </script>
+</body>
+</html>

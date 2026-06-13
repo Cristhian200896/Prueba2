@@ -1,0 +1,455 @@
+/* Limpieza de márgenes por defecto */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    padding: 10px;
+    background-color: white; 
+    margin: 0;
+}
+
+.contenedordesplegable {
+    text-decoration: none;
+    color: #1a3a5f;
+    font-weight: bold;
+    margin-left: 20px;
+    font-family: Arial, sans-serif;
+    max-width: 100%;
+}
+
+.contenedordesplegable a.botonpadre linkdirecto {
+    color: #ffcc00;
+}
+
+/* --- REGLA GENERAL PARA IMÁGENES (Una sola vez) --- */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Barra de navegación principal */
+.navegacion {
+    background-color: #e8e4d9; 
+    align-items: center;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Contenedor de la lista (Adaptado para Celular) */
+.menuprincipal {
+    list-style: none;
+    display: flex;
+    flex-direction: row; /* Mantener en fila pero con menos espacio */
+    gap: 10px;           /* Espaciado controlado en celular */
+    padding: 0;
+    margin-left: 0;   
+}
+
+/* Posicionamiento base para cada pestaña en celular */
+.menuprincipal > li {
+    position: relative; 
+    margin: 0 5px;       /* Reducido para pantallas chicas */
+}
+
+.menuprincipal > li > a {
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #333333;
+    font-weight: bold;
+    font-size: 11px;     /* Ligeramente más chico en celular para que quepa */
+    letter-spacing: 0.5px;
+    display: block;
+}
+
+.tienedesplegable {
+    position: relative;
+}
+
+/* --- EL BOTÓN DESPLEGABLE (CARTA) --- */
+.botonpadre {
+    text-transform: uppercase;
+    color: #333333;
+    font-weight: bold;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    list-style: none;
+    user-select: none;
+}
+
+.botonpadre::-webkit-details-marker {
+    display: none;
+}
+
+.botonpadre:hover,
+.menuprincipal > li > a:hover {
+    color: #666666;
+}
+
+/* --- EL CUADRO DESPLEGABLE DE PLATOS --- */
+.submenu {
+    position: absolute;
+    top: 100%; 
+    left: 50%;
+    transform: translateX(-50%); /* Centrado respecto a su botón en móvil */
+    border-radius: 4px;
+    background-color: #ffffff;
+    min-width: 200px;
+    list-style: none;
+    margin: 0;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+    border: 1px solid #cccccc;
+    z-index: 1000;
+    padding: 0;
+}
+
+.submenu li a {
+    text-decoration: none;
+    color: #1e3c40; 
+    font-size: 12px;
+    font-weight: bold;
+    padding: 14px 18px;
+    display: block;
+    border-bottom: 1px solid #eeeeee;
+    text-transform: uppercase;
+    transition: background-color 0.2s, color 0.2s ease;
+    background-color: #ffffff;
+}
+
+.submenu li a.activo {
+    color: black;
+    background-color: #ffffff;
+}
+
+.submenu li a:not(.activo):hover,
+.submenu li a:hover {
+    color: #ffffff;
+    background-color: #c67a32;
+}
+
+.submenu li:last-child a {
+    border-bottom: none;
+}
+
+/* --- SECCIÓN HERO / BANNER CENTRAL --- */
+.botondentroimagen {
+    position: relative;
+    width: 100%;
+    height: 60vh; /* Ajustado para que no consuma tanta pantalla vertical en móvil */
+    overflow: hidden;
+    padding: 0;
+}
+
+.fondoimagen {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(70%);
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+.banerdecentro {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    background-color: #ffffff;
+}
+
+.banerdecentro img {
+    width: 100%;
+    height: 200px; /* Más bajo en móvil para evitar scroll eterno */
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Contenedor de botones del Banner (Vertical en Celular) */
+.contenedorboton {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    gap: 15px;
+    display: flex;
+    flex-direction: column; /* Uno abajo del otro en celular */
+    z-index: 10;
+    width: 80%; /* Ocupa buena pantalla para fácil click */
+    text-align: center;
+}
+
+.btn {
+    display: block;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 6px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+    transform: scale(1.05); /* Escala más sutil en celular para evitar bugs visuales */
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.4);
+}
+
+.botoncomidas, .botonbar {
+    background-color: #888888;
+    color: black;
+}
+
+/* --- CONFIGURACIÓN PIE DE PÁGINA RESPONSIVO --- */
+.piepagina {
+    background-color: #2c3033; 
+    width: 100%; /* Cambiado de 100vw para evitar bugs de scroll lateral */
+    font-family: Arial, sans-serif;
+    padding: 30px 15px;
+    margin-top: auto;
+    color: white;
+}
+
+.contenedorfooter {
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.75)), url(../imagen.jpg);
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    padding: 30px 15px;
+}
+
+/* Bloque de columnas (Vertical por defecto en celular) */
+.bloquecolumnastextos {
+    display: flex;
+    flex-direction: column; /* Columna sobre columna en celular */
+    gap: 30px;
+    width: 100%;
+}
+
+.columnaizquierda, .columnaderecha {
+    flex: 1;
+    max-width: 100%;
+    text-align: center; /* Centrado para que luzca mejor en pantallas verticales */
+}
+
+.tituloseccion {
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.mt2 { margin-top: 20px; }
+
+.textomenu, .textobuenastardes p, .textodireccion, .textobuenasnoches p {
+    color: #b0b3b5;
+    font-size: 13.5px;
+    line-height: 1.5;
+}
+
+.enlaceslegales a {
+    color: #b0b3b5;
+    font-size: 13px;
+    text-decoration: none;
+    margin: 0 10px;
+    display: inline-block;
+}
+
+.enlaceslegales a:hover { text-decoration: underline; }
+
+.titulodireccion {
+    color: #ffffff;
+    font-size: 20px;
+    font-style: italic;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+.copyright {
+    color: #888888;
+    font-size: 12px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+/* --- BOTÓN DE WHATSAPP --- */
+.botonwasap {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    z-index: 1000;
+}
+
+/* Corregido el ancho en porcentaje que deformaba el círculo */
+.botonwasap img {
+    width: 50px;
+    height: 50px;
+    background-color: #1a3a5f;
+    border-radius: 50%; /* Círculo perfecto */
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease;
+}
+
+.botonwasap:hover img {
+    transform: scale(1.1);
+}
+
+.tooltipwasap {
+    background-color: #ffffff;
+    color: #4a4a4a;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin-right: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+    order: 1;                 
+    position: relative;
+    white-space: nowrap;
+    opacity: 0;                
+    visibility: hidden;
+    transform: translateX(10px); 
+    transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease;
+}
+
+.botonwasap:hover .tooltipwasap {
+    opacity: 1;                
+    visibility: visible;
+    transform: translateX(0);  
+}
+
+.tooltipwasap::after {
+    content: '';
+    position: absolute;
+    right: -8px;
+    top: 50%;
+    transform: translateY(-50%);
+    border-width: 8px 0 8px 8px;
+    border-style: solid;
+    border-color: transparent transparent transparent #ffffff;
+}
+
+.linkdirecto {
+    text-decoration: none;    
+    display: inline-block;     
+}
+
+.linkdirecto:hover {
+    color: #ffcc00;            
+}
+
+.logoimagen {
+    height: 45px; /* Altura controlada en celular */
+    width: auto;
+    object-fit: contain;
+}
+
+.logocontainer {
+    display: flex;
+    align-items: center;
+}
+
+
+/* ==============================================================
+   ESTILOS EXCLUSIVOS PARA COMPUTADORA (Pantallas desde 768px)
+   ============================================================== */
+@media (min-width: 768px) {
+    body {
+        padding: 0; /* Remueve paddings innecesarios de fondo en escritorio */
+    }
+
+    /* La barra toma su altura elegante y más aire a los lados */
+    .navegacion {
+        padding: 0px 50px; 
+        height: 80px;      
+    }
+
+    .logoimagen {
+        height: 60px;     
+        width: auto;
+    }
+
+    /* El menú se expande horizontalmente con buen espacio */
+    .menuprincipal {
+        gap: 0px;
+    }
+
+    .menuprincipal > li {
+        margin: 0 25px;
+    }
+
+    .menuprincipal > li > a, .botonpadre {
+        font-size: 12px;
+    }
+
+    .submenu {
+        left: 0;
+        transform: none; /* Resetea el centrado móvil */
+        min-width: 250px;
+    }
+
+    /* Banner más imponente en PC */
+    .botondentroimagen {
+        height: 80vh;
+    }
+
+    .banerdecentro img {
+        height: 350px;
+    }
+
+    /* Botones del banner vuelven a estar uno al lado del otro */
+    .contenedorboton {
+        flex-direction: row;
+        width: auto;
+    }
+
+    .btn {
+        padding: 15px 35px;
+        font-size: 18px;
+    }
+    
+    .btn:hover {
+        transform: scale(1.1);
+    }
+
+    /* El footer vuelve a dividirse en dos extremos limpios */
+    .bloquecolumnastextos {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .columnaizquierda {
+        text-align: left;
+        max-width: 50%;
+    }
+
+    .columnaderecha {
+        text-align: right;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        max-width: 1200px;
+    }
+
+    .contenedorfooter {
+        padding: 80px 60px 50px 60px;
+    }
+
+    .enlaceslegales a {
+        margin-left: 20px;
+        margin-right: 0;
+    }
+}
